@@ -2,7 +2,6 @@
 <div align="center">
 
 # ABDULLAH · J2M0
-### `Junior FiveM Developer`
 
 ![](https://img.shields.io/badge/Framework-QBCore-1D9E75?style=flat-square&labelColor=0d1117)
 ![](https://img.shields.io/badge/Language-Lua-5DCAA5?style=flat-square&labelColor=0d1117)
